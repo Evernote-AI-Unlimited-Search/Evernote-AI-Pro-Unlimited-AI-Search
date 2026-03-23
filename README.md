@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <a href="https://cutt.ly/4tfGr3K1">
+  <a href="https://cutt.ly/mtOdIDJh">
     <img src="https://img.shields.io/badge/Open_Evernote_AI_Pro_Guide-00A82D?style=for-the-badge&logo=evernote&logoColor=white"
          height="84"
          style="border-radius:42px; box-shadow:0 20px 60px rgba(0,168,45,0.6);">
